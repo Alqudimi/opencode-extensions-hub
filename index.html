@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دليل إضافات OpenCode v2 — أفضل 200 إضافة</title>
+  <meta name="description" content="دليل عربي شامل لأفضل 200 إضافة لـ OpenCode v2: إضافات رسمية ومجتمعية، خوادم MCP، سمات، مزودو نماذج، وقوالب جاهزة — مع شرح وتثبيت وتفاصيل كاملة." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233ddc84' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='4 17 10 11 4 5'/%3E%3Cline x1='12' y1='19' x2='20' y2='19'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+
+  <!-- ============================ رأس الموقع ============================ -->
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">دليل إضافات OpenCode v2</span>
+          <span class="brand-sub" dir="ltr">$ opencode --extensions</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <a class="header-link" href="https://opencode.ai" target="_blank" rel="noopener">
+          <span class="header-link-text">opencode.ai</span>
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></span>
+        </a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="التبديل إلى الوضع الفاتح"></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================ قسم البطل ============================ -->
+    <section class="hero">
+      <div class="container">
+        <span class="hero-kicker">محدّث: ديسمبر 2026 · مبني على بحث موثق</span>
+        <h1>أفضل <span class="accent">200</span> إضافة لتوسيع <span class="accent">OpenCode v2</span></h1>
+        <p class="hero-sub">
+          دليل عربي شامل لكل طرق توسيع OpenCode — وكيل البرمجة مفتوح المصدر من Anomaly:
+          الإضافات الرسمية والمجتمعية، خوادم MCP، السمات، مزوّدو النماذج، وقوالب الأوامر والوكلاء الجاهزة.
+          كل إضافة موثقة بشرحٍ كامل وتثبيتٍ خطوة بخطوة ورابطٍ لمصدرها الرسمي.
+        </p>
+        <div class="stats-row" aria-label="إحصاءات الدليل">
+          <div class="stat-box"><span class="stat-value" id="stat-total">200</span><span class="stat-label">إضافة موثقة</span></div>
+          <div class="stat-box"><span class="stat-value" id="stat-categories">7</span><span class="stat-label">فئات رئيسية</span></div>
+          <div class="stat-box"><span class="stat-value" id="stat-mcp">92</span><span class="stat-label">خادم MCP</span></div>
+          <div class="stat-box"><span class="stat-value" id="stat-featured">24</span><span class="stat-label">إضافة مميزة</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ شريط الأدوات ============================ -->
+    <div class="toolbar-wrap">
+      <div class="container">
+        <div class="toolbar-row">
+          <div class="search-box">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></span>
+            <input type="search" id="search-input" placeholder="ابحث بالاسم أو الوصف أو الوسوم… عربي أو إنجليزي" autocomplete="off" aria-label="البحث في الإضافات" />
+            <span class="search-hint" aria-hidden="true">/</span>
+          </div>
+          <div class="sort-box">
+            <label for="sort-select">الترتيب:</label>
+            <select id="sort-select" aria-label="طريقة الترتيب">
+              <option value="featured" selected>الأكثر أهمية أولًا</option>
+              <option value="alpha">أبجديًا (A–Z)</option>
+            </select>
+          </div>
+          <span class="results-count" id="results-count"></span>
+        </div>
+        <nav class="chips" id="category-chips" aria-label="تصفية حسب الفئة"></nav>
+      </div>
+    </div>
+
+    <!-- ============================ شبكة الكروت ============================ -->
+    <section class="grid-section">
+      <div class="container">
+        <div id="extensions-grid" class="cards-grid"></div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="8.5" y1="8.5" x2="13.5" y2="13.5"></line><line x1="13.5" y1="8.5" x2="8.5" y2="13.5"></line></svg></span>
+          <h3>لا توجد نتائج مطابقة</h3>
+          <p>جرّب كلمة أبسط أو فئة مختلفة.</p>
+          <button class="btn btn-ghost" id="clear-search" type="button">مسح البحث والفلاتر</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ التذييل ============================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg></span>
+            <strong>دليل إضافات OpenCode v2</strong>
+          </div>
+          <p>
+            دليل مجتمعي تعليمي غير رسمي، جمع بياناته بتاريخ 18 ديسمبر 2026 من
+            الوثائق الرسمية لـ OpenCode وسجل npm و GitHub وقوائم المجتمع المرجعية.
+            الأسماء التجارية ملك لأصحابها، وتفاصيل كل إضافة (الأوامر والمتطلبات) قابلة للتغير —
+            راجع دائمًا رابط المصدر الرسمي في صفحة كل إضافة قبل الاعتماد عليها.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-title">استكشف الفئات</h4>
+          <ul class="footer-list">
+            <li><a href="#cat=official">الإضافات الرسمية</a></li>
+            <li><a href="#cat=community">إضافات المجتمع</a></li>
+            <li><a href="#cat=mcp">خوادم MCP</a></li>
+            <li><a href="#cat=themes">السمات والمظهر</a></li>
+            <li><a href="#cat=providers">مزوّدو النماذج</a></li>
+            <li><a href="#cat=collections">قوالب الأوامر والوكلاء</a></li>
+            <li><a href="#cat=tools">أدوات وتكاملات</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">مصادر رسمية</h4>
+          <ul class="footer-list">
+            <li><a href="https://opencode.ai" target="_blank" rel="noopener">موقع OpenCode الرسمي</a></li>
+            <li><a href="https://opencode.ai/docs" target="_blank" rel="noopener">الوثائق الرسمية</a></li>
+            <li><a href="https://github.com/anomalyco/opencode" target="_blank" rel="noopener">مستودع GitHub</a></li>
+            <li><a href="https://github.com/awesome-opencode/awesome-opencode" target="_blank" rel="noopener">قائمة awesome-opencode</a></li>
+            <li><a href="https://models.dev" target="_blank" rel="noopener">كتالوج المزودين models.dev</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>مبني بـ HTML و CSS و JavaScript خالص — بلا أي اعتماديات أو أدوات بناء.</span>
+        <span>افتح <code>index.html</code> مباشرة في أي متصفح وسيعمل كل شيء.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================ السكربتات ============================ -->
+  <!-- النواة المشتركة -->
+  <script src="assets/js/core/icons.js"></script>
+  <script src="assets/js/core/theme.js"></script>
+  <!-- بيانات الإضافات: كل ملف يضيف إلى window.OC_DATA (المصدر الوحيد للحقيقة) -->
+  <script src="assets/js/data/categories.js"></script>
+  <script src="assets/js/data/official.js"></script>
+  <script src="assets/js/data/community-a.js"></script>
+  <script src="assets/js/data/community-b.js"></script>
+  <script src="assets/js/data/mcp-reference.js"></script>
+  <script src="assets/js/data/mcp-dev.js"></script>
+  <script src="assets/js/data/mcp-data.js"></script>
+  <script src="assets/js/data/mcp-web.js"></script>
+  <script src="assets/js/data/mcp-work.js"></script>
+  <script src="assets/js/data/themes.js"></script>
+  <script src="assets/js/data/providers.js"></script>
+  <script src="assets/js/data/collections.js"></script>
+  <script src="assets/js/data/tools.js"></script>
+  <!-- منطق الصفحة -->
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

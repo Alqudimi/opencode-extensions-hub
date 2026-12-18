@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تفاصيل الإضافة — دليل إضافات OpenCode v2</title>
+  <meta name="description" content="تفاصيل الإضافة في دليل إضافات OpenCode v2: نظرة عامة، الفوائد، طريقة الاستخدام، التثبيت، والمصدر الرسمي." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233ddc84' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='4 17 10 11 4 5'/%3E%3Cline x1='12' y1='19' x2='20' y2='19'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/detail.css" />
+</head>
+<body>
+
+  <!-- ============================ رأس الموقع ============================ -->
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">دليل إضافات OpenCode v2</span>
+          <span class="brand-sub" dir="ltr">$ opencode --extensions</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <a class="header-link" href="index.html">
+          <span class="header-link-text">العودة إلى الدليل</span>
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg></span>
+        </a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="التبديل إلى الوضع الفاتح"></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- مسار التنقل -->
+    <div class="container">
+      <nav class="breadcrumb" id="breadcrumb" aria-label="مسار التنقل"></nav>
+    </div>
+
+    <!-- جسم الصفحة: يُملأ من ملفات البيانات حسب معرّف الإضافة في الرابط -->
+    <div id="detail-body">
+      <section class="detail-header">
+        <div class="container">
+          <div class="badges-row" id="detail-badges"></div>
+          <h1 id="detail-name"></h1>
+          <p class="detail-tagline" id="detail-tagline"></p>
+        </div>
+      </section>
+
+      <div class="container">
+        <div class="detail-layout">
+          <div class="detail-main" id="detail-main">
+            <!-- الأقسام: نظرة عامة / الفوائد / الاستخدام / التثبيت / ذات صلة -->
+          </div>
+          <aside class="detail-aside" id="detail-aside">
+            <!-- الشريط الجانبي: المعلومات / الوسوم / زر العودة -->
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <!-- حالة عدم العثور على الإضافة -->
+    <div id="not-found" class="not-found container" hidden>
+      <h2>لم نجد هذه الإضافة</h2>
+      <p>
+        المعرف المطلوب
+        <code class="not-found-id"></code>
+        غير موجود في بيانات الدليل. ربما حُذفت أو تغيّر معرّفها.
+      </p>
+      <a class="btn btn-primary" href="index.html">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg></span>
+        العودة إلى الدليل الرئيسي
+      </a>
+    </div>
+  </main>
+
+  <!-- ============================ التذييل ============================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>دليل مجتمعي تعليمي — راجع المصدر الرسمي في الأعلى لأحدث تفاصيل الإضافة.</span>
+        <span>مبني بـ HTML و CSS و JavaScript خالص.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================ السكربتات ============================ -->
+  <script src="assets/js/core/icons.js"></script>
+  <script src="assets/js/core/theme.js"></script>
+  <script src="assets/js/data/categories.js"></script>
+  <script src="assets/js/data/official.js"></script>
+  <script src="assets/js/data/community-a.js"></script>
+  <script src="assets/js/data/community-b.js"></script>
+  <script src="assets/js/data/mcp-reference.js"></script>
+  <script src="assets/js/data/mcp-dev.js"></script>
+  <script src="assets/js/data/mcp-data.js"></script>
+  <script src="assets/js/data/mcp-web.js"></script>
+  <script src="assets/js/data/mcp-work.js"></script>
+  <script src="assets/js/data/themes.js"></script>
+  <script src="assets/js/data/providers.js"></script>
+  <script src="assets/js/data/collections.js"></script>
+  <script src="assets/js/data/tools.js"></script>
+  <script src="assets/js/detail.js"></script>
+</body>
+</html>
