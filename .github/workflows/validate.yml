@@ -1,0 +1,32 @@
+name: Validate
+
+# فحص تلقائي للبيانات والمراجع عند كل رفع أو طلب دمج.
+# لا ينشر شيئًا: النشر يتم عبر GitHub Pages من فرع main مباشرة.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: فحص البيانات والمراجع
+    runs-on: ubuntu-latest
+    steps:
+      - name: جلب المستودع
+        uses: actions/checkout@v4
+
+      - name: تجهيز Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: فحص بيانات الإضافات (200 إضافة)
+        run: node tools/validate.js
+
+      - name: فحص مراجع الملفات والروابط
+        run: node tools/check-links.js

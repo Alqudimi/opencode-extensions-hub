@@ -1,0 +1,18 @@
+# توحيد نهايات الأسطر (ملفات المشروع كلها نصية)
+* text=auto eol=lf
+
+# Markdown وثائق
+*.md text
+
+# الملفات الثابتة الناتجة
+*.html text
+*.css text
+*.js text
+*.json text
+*.xml text
+*.txt text
+*.yml text
+*.yaml text
+
+# لا تُعدّل هذه الشرطة: ملف خاص بـ GitHub Pages
+.nojekyll text

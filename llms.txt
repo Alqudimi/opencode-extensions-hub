@@ -1,0 +1,38 @@
+# دليل إضافات OpenCode v2 (OpenCode v2 Extensions Hub)
+
+> Arabic-first static documentation site cataloging 200 extensions for OpenCode v2 across 7 categories (8 official, 50 community, 92 MCP servers, 16 themes, 20 providers, 9 collections, 5 tools). Pure HTML/CSS/JavaScript, zero dependencies, no build step. All UI text is Arabic (RTL); code identifiers are English.
+> موقع عربي ثابت يوثق 200 إضافة لتوسيع OpenCode v2 في 7 فئات، بلا اعتماديات وبلا خطوة بناء.
+
+## Key facts / حقائق أساسية
+
+- Live site: https://alqudimi.github.io/opencode-extensions-hub/
+- Repository: https://github.com/Alqudimi/opencode-extensions-hub
+- License: MIT
+- Entry points: `index.html` (catalog) and `detail.html#<extension-id>` (detail template)
+- Data lives in `assets/js/data/*.js`, registering into `window.OC_DATA` / `window.OC_CATEGORIES`
+- No npm, no framework, no build; works from `file://`
+- Verification: `node tools/validate.js` and `node tools/check-links.js`
+
+## Docs
+
+- [Docs index](docs/README.md): complete documentation map
+- [Getting started](docs/getting-started.md): first 5 minutes
+- [User guide](docs/user-guide.md): every screen and control
+- [Data guide](docs/data-guide.md): add/edit extensions and categories
+- [Data schema](docs/data-schema.md): every field, type and rule
+- [Architecture](docs/architecture.md): design decisions and invariants
+- [Development](docs/development.md): local workflow and checks
+- [Deployment](docs/deployment.md): GitHub Pages operations
+- [SEO](docs/seo.md): indexing, sitemap, structured data
+- [FAQ](docs/faq.md) and [Troubleshooting](docs/troubleshooting.md)
+- [AI guide](docs/ai-guide.md): instructions for LLM agents working in this repo
+- [Glossary](docs/glossary.md)
+
+## How to extend safely (for AI agents) / ملخص للنماذج
+
+1. Read `docs/ai-guide.md` before editing.
+2. Add content by editing `assets/js/data/*.js` only; never wire extension names into UI code.
+3. If you add a new data file, add a `<script>` line to BOTH `index.html` and `detail.html` before `app.js`/`detail.js`.
+4. Keep `id` unique and stable, `link` https-only, `install.code` present.
+5. Run `node tools/validate.js` and `node tools/check-links.js` after every change.
+6. Keep zero dependencies, pure vanilla JS, logical CSS properties, and escape all interpolated text with `escapeHtml()`.

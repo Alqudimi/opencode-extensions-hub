@@ -1,0 +1,50 @@
+name: ✨ طلب ميزة
+description: اقترح إضافة أو تحسينًا للدليل أو الموقع
+title: "[feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        رائع أنك تفكر معنا! اشرح الفكرة والفائدة، وسنناقشها.
+  - type: dropdown
+    id: area
+    attributes:
+      label: المجال
+      options:
+        - محتوى (إضافة جديدة إلى الدليل)
+        - فئة جديدة
+        - واجهة وتجربة المستخدم
+        - البحث والفلترة
+        - التوثيق
+        - أدوات الفحص / CI
+        - أخرى
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: المشكلة أو الفجوة
+      description: ما الذي ينقصك أو يزعجك حاليًا؟
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: الحل المقترح
+      description: كيف تتخيل الميزة؟
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: بدائل فكرت فيها
+  - type: input
+    id: extension-link
+    attributes:
+      label: إن كان اقتراحك إضافة جديدة للدليل
+      placeholder: "رابط المصدر الرسمي للإضافة (https://…)"
+  - type: textarea
+    id: extra
+    attributes:
+      label: أي شيء إضافي

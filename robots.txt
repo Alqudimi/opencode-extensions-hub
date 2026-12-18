@@ -1,0 +1,8 @@
+# مرحبًا بعناكب محركات البحث
+# Welcome, search engine crawlers
+
+User-agent: *
+Allow: /
+
+# خريطة الموقع / Sitemap
+Sitemap: https://alqudimi.github.io/opencode-extensions-hub/sitemap.xml

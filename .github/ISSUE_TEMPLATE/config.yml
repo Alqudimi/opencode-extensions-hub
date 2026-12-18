@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📖 التوثيق الكامل
+    url: https://github.com/Alqudimi/opencode-extensions-hub/tree/main/docs
+    about: قبل فتح Issue جرّب البحث في docs أو docs/troubleshooting.md
+  - name: 🔐 الإبلاغ عن ثغرة أمنية (خاص)
+    url: https://github.com/Alqudimi/opencode-extensions-hub/security/advisories/new
+    about: لا تفتح Issue عامًا للثغرات — استخدم هذه القناة السرية
+  - name: 💬 الأسئلة الشائعة
+    url: https://github.com/Alqudimi/opencode-extensions-hub/blob/main/docs/faq.md
+    about: أسئلة متكررة بإجابات سريعة

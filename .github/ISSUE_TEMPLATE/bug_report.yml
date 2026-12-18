@@ -1,0 +1,51 @@
+name: 🐞 بلاغ خطأ
+description: شيء لا يعمل كما ينبغي (صفحة، بحث، فلتر، تنسيق…)
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        شكرًا لمساعدتنا! قبل الإرسال جرّب: تحديث الصفحة (`Ctrl+Shift+R`)، فتح Console المتصفح (`F12`)، والاطلاع على [حل المشكلات](../docs/troubleshooting.md).
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: ما الذي حدث؟
+      description: صف ما رأيته فعلًا وما توقعت أن تراه.
+      placeholder: "مثال: ضغطت على شريحة الفئة MCP لكن الشبكة ما زالت تعرض كل الإضافات."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: خطوات إعادة المشكلة
+      description: خطوة خطوة حتى نستطيع إعادة إنتاجها.
+      placeholder: |
+        1. افتح index.html
+        2. اكتب "memory" في البحث
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: أين حدثت المشكلة؟
+      placeholder: "الرابط أو اسم الملف (index.html / detail.html#id)"
+  - type: input
+    id: environment
+    attributes:
+      label: المتصفح والنظام
+      placeholder: "Chrome 130 على Android 14 / Firefox على Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: console
+    attributes:
+      label: أخطاء Console (إن وجدت)
+      description: انسخ أخطاء تبويب Console في أدوات المطور.
+      render: shell
+  - type: textarea
+    id: extra
+    attributes:
+      label: لقطة شاشة أو أي سياق إضافي
+      description: اسحب الصورة هنا أو ألصق أي تفاصيل أخرى.
