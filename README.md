@@ -1,5 +1,7 @@
 # دليل إضافات OpenCode v2 — أفضل 200 إضافة
 
+**🌐 الموقع المباشر:** https://alqudimi.github.io/opencode-extensions-hub/ · **المستودع:** https://github.com/Alqudimi/opencode-extensions-hub
+
 موقع ثابت (Static Site) كامل ومستقل، يوثّق **أفضل 200 إضافة لتوسيع OpenCode v2**
 موزعة على 7 فئات، بواجهة عربية RTL وبحث فوري وصفحة تفاصيل كاملة لكل إضافة.
 
